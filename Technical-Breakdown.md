@@ -1,7 +1,6 @@
 ### What is this?
 
-If you're thinking about contributing to the project, start here. I'll break down the parts.
-
+If you're thinking about contributing to the project, read on
 ### The React Frontend
 
 All of the logic is done within React. Piano Trainer is heavily reliant on [react-piano](https://github.com/kevinsqi/react-piano/blob/master/src/MidiNumbers.js) which has helpful functions within `MidiNumbers.js`.
