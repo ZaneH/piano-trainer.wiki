@@ -15,6 +15,6 @@ More question types are on-the way!
 
 <img src="https://user-images.githubusercontent.com/8400251/178393757-cb653d24-abdf-48d7-8b0d-da4ecd94755e.png" height="150px" />
 
-<!-- ## Can I contribute?
+## Can I contribute?
 
-Yes! I'm writing a high-level document of how it works here: Piano Trainer Technical Guide -->
+Yes! [Read about some of the high-level components here](https://github.com/ZaneH/piano-trainer/wiki/Technical-Breakdown)
