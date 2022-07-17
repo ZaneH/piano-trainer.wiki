@@ -30,6 +30,8 @@ Tauri apps are built on Rust. There are only a handful of important notes here a
 - Load `tauri-plugin-store` to create a Store. It's a plaintext file called `.settings.dat` which persistently stores user settings (mute sound, disable crash reports, etc.)
 - Create a `MidiState` that's managed by Tauri. This contains the active MIDI connection
 - Create 2 functions: `open_midi_connection` and `list_midi_connections` that can be used in React
+    - `open_midi_connection`: Creates a MIDI connection at a specified index and stores it in MidiState
+    - `list_midi_connections`: Returns a HashMap of port names and their respective index
 - Run the app
 
 That's it! To start running the program locally, read the [development guide here](https://github.com/ZaneH/piano-trainer#run-locally).
