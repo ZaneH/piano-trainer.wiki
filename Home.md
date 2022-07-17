@@ -4,4 +4,4 @@
 
 ## Can I contribute?
 
-Yes! [Read about some of the high-level components here](https://github.com/ZaneH/piano-trainer/wiki/Technical-Breakdown)
+Yes! [Read about how it works here](https://github.com/ZaneH/piano-trainer/wiki/Technical-Breakdown)
