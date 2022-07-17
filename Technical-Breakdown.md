@@ -18,7 +18,7 @@ Within that, here are the main components of the UI:
 - `Quiz`: The quiz screen. All of the question generation logic is in here for now
     - `QuizOption`: The quiz answer choices
 - `SettingsSidebar`: Displays all of the Settings within the sidebar as a `SettingRow`
-    - `SettingRow`: Displays either a checkbox or dropdown
+    - `SettingRow`: Displays either a checkbox or dropdown and a label for the setting
 - `SidebarProvider`: Simple wrapper to allow any component to open/close the sidebar
 - `SoundfontProvider`: Loads a Soundfound and allows for playback
 - `TrainerDisplay`: Contains the Scale & Mode dropdowns as well as ping-pong mode, etc.
