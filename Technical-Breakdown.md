@@ -1,6 +1,7 @@
 ### What is this?
 
 If you're thinking about contributing to the project, read on
+
 ### The React Frontend
 
 All of piano logic is done within React. Rust handles our MIDI connections. Piano Trainer is heavily reliant on [react-piano](https://github.com/kevinsqi/react-piano/blob/master/src/MidiNumbers.js) which has helpful functions within `MidiNumbers.js`.
@@ -22,4 +23,15 @@ Within that, here are the main components of the UI:
 - `SoundfontProvider`: Loads a Soundfound and allows for playback
 - `TrainerDisplay`: Contains the Scale & Mode dropdowns as well as ping-pong mode, etc.
 
+### Rust Backend
+
+Tauri apps are built on Rust. There are only a handful of important notes here as most of the logic is in React.
+- We load `sentry-tauri` into the Tauri app. It adds crash reports via [Sentry](https://sentry.io/)
+- Load `tauri-plugin-store` to create a Store. It's a plaintext file called `.settings.dat` which persistently stores user settings (mute sound, disable crash reports, etc.)
+- Create a `MidiState` that's managed by Tauri. This contains the active MIDI connection
+- Create 2 functions: `open_midi_connection` and `list_midi_connections` that can be used in React
+- Run the app
+
 That's it! To start running the program locally, read the [development guide here](https://github.com/ZaneH/piano-trainer#run-locally).
+
+The `start-dev.sh` script is only tested on macOS, the important part is the `export TAURI_DEV_WATCHER_IGNORE_FILE=$(pwd)/.taurignore` and `yarn tauri dev`. Without those set it likely won't work.
