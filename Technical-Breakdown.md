@@ -8,7 +8,7 @@ All of piano logic is done within React. Rust handles our MIDI connections. Pian
 
 Everything starts in `./src/App.tsx` where we return all of the UI contents. These are the top-level components that store the state data:
 - `KVProvider`: Key-value Provider. This is responsible for storing settings persistently and managing the setting states
-- `SidebarProvider`: Simple wrapper to give the entire app access to the sidebar overlay
+- `SidebarProvider`: Simple wrapper to allow any component to open/close the sidebar
 - `TrainerProvider`: Contains information about what's being practiced. Also handles logic for incrementing notes
 - `ScreenManager`: Simple wrapper to switch between practice mode and quiz mode
 
@@ -19,7 +19,6 @@ Within that, here are the main components of the UI:
     - `QuizOption`: The quiz answer choices
 - `SettingsSidebar`: Displays all of the Settings within the sidebar as a `SettingRow`
     - `SettingRow`: Displays either a checkbox or dropdown and a label for the setting
-- `SidebarProvider`: Simple wrapper to allow any component to open/close the sidebar
 - `SoundfontProvider`: Loads a Soundfound and allows for playback
 - `TrainerDisplay`: Contains the Scale & Mode dropdowns as well as ping-pong mode, etc.
 
