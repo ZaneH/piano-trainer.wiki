@@ -25,7 +25,7 @@ Within that, here are the main components of the UI:
 ### Rust Backend
 
 Tauri apps are built on Rust. There are only a handful of important notes here as most of the logic is in React.
-- Load `tauri-plugin-store` to create a Store. It's a plaintext file called `.settings.dat` which persistently stores user settings (mute sound, disable crash reports, etc.)
+- Load `tauri-plugin-store` to create a Store. It's a JSON file called `.settings.dat` which persistently stores user settings (mute sound, disable crash reports, etc.)
 - We load `sentry-tauri` into the Tauri app. It adds crash reports via [Sentry](https://sentry.io/)
     - I'm using a custom branch for `sentry-tauri` that checks if crash reporting is disabled in `.settings.dat` before loading Sentry
 - Create a `MidiState` that's managed by Tauri. This contains the active MIDI connection
