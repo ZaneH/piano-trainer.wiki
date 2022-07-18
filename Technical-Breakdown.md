@@ -1,6 +1,6 @@
 ### What is this?
 
-If you're thinking about contributing to the project, read on
+If you want to understand the codebase, read on...
 
 ### The React Frontend
 
