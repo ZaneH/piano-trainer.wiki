@@ -36,4 +36,4 @@ Tauri apps are built on Rust. There are only a handful of important notes here a
 
 That's it! To start running the program locally, read the [development guide here](https://github.com/ZaneH/piano-trainer#run-locally).
 
-The `start-dev.sh` script is only tested on macOS, the important part is the `export TAURI_DEV_WATCHER_IGNORE_FILE=$(pwd)/.taurignore` and `yarn tauri dev`. Without those it won't work.
+The `start-dev.sh` script is only tested on macOS. On Windows, you can use `yarn tauri dev` instead.
