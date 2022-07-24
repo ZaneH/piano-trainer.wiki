@@ -7,12 +7,14 @@ If you want to understand the codebase, read on...
 All of piano logic is done within React. Rust handles our MIDI connections. Piano Trainer is heavily reliant on [react-piano](https://github.com/kevinsqi/react-piano/blob/master/src/MidiNumbers.js) which has helpful functions within `MidiNumbers.js` (ex. `.fromNote(...)` and `.getAttributes(...)`)
 
 Everything starts in `./src/App.tsx` where we return all of the UI contents. These are the top-level components that store the state data:
+
 - `KVProvider`: Key-value Provider. This is responsible for storing settings persistently and managing the setting states
 - `SidebarProvider`: Simple wrapper to allow any component to open/close the sidebar
 - `TrainerProvider`: Contains information about what's being practiced. Also handles logic for incrementing notes
 - `ScreenManager`: Simple wrapper to switch between practice mode and quiz mode
 
 Within that, here are the main components of the UI:
+
 - `Keyboard`: The on-screen keyboard at the bottom. Responsible for playing piano sound and mouse input. Also handles MIDI input
 - `TrainerPiano`: The on-screen keyboard at the top. Responsible for highlighting the `activeNotes` to the user
 - `Quiz`: The quiz screen. All of the question generation logic is in here for now
@@ -21,6 +23,10 @@ Within that, here are the main components of the UI:
     - `SettingRow`: Displays either a checkbox or dropdown and a label for the setting
 - `SoundfontProvider`: Loads a Soundfound and allows for playback
 - `TrainerDisplay`: Contains the Scale & Mode dropdowns as well as ping-pong mode, etc.
+
+#### Translations (i18next)
+
+All of the on-screen text is being tracked in `./src/i18n/` to translate components. Use `en.ts` where applicable.
 
 ### Rust Backend
 
