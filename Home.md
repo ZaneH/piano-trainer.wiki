@@ -1,6 +1,6 @@
 ## What does Piano Trainer do?
 
-[Watch this :)](https://vimeo.com/730642802)
+[Watch the video](https://vimeo.com/730642802)
 
 ## Can I contribute?
 
