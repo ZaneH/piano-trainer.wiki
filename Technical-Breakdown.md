@@ -4,7 +4,7 @@ If you want to understand the codebase, read on...
 
 ### The React Frontend
 
-All of piano logic is done within React. Rust handles our MIDI connections. Piano Trainer is heavily reliant on [react-piano](https://github.com/kevinsqi/react-piano/blob/master/src/MidiNumbers.js) which has helpful functions within `MidiNumbers.js` (ex. `.fromNote(...)` and `.getAttributes(...)`)
+All of the piano logic is done within React. Rust handles our MIDI connections. Piano Trainer is heavily reliant on [react-piano](https://github.com/kevinsqi/react-piano/blob/master/src/MidiNumbers.js) which has helpful functions within `MidiNumbers.js` (ex. `.fromNote(...)` and `.getAttributes(...)`)
 
 Everything starts in `./src/App.tsx` where we return all of the UI contents. These are the top-level components that store the state data:
 
